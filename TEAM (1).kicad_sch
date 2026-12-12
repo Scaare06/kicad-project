@@ -1,0 +1,152 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3bd00a05-70db-4d54-9b07-3886f051a9d9")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 95.25 104.14)
+		(size 58.42 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "319b31aa-d350-4abf-8551-057a8bd26818")
+		(property "Sheetname" "ISOLATION"
+			(at 95.25 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ISOLATION.kicad_sch"
+			(at 95.25 149.1746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "TEAM (1)"
+				(path "/3bd00a05-70db-4d54-9b07-3886f051a9d9"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 137.16 20.32)
+		(size 62.23 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3c242517-2859-4c9a-9aaf-413ffcc67c38")
+		(property "Sheetname" "BREAK"
+			(at 137.16 19.6084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BREAK.kicad_sch"
+			(at 137.16 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "TEAM (1)"
+				(path "/3bd00a05-70db-4d54-9b07-3886f051a9d9"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 16.51)
+		(size 64.77 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8e4ee781-20c3-401e-bd23-ecf51f5ae922")
+		(property "Sheetname" "Input protection"
+			(at 20.32 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Input protection.kicad_sch"
+			(at 20.32 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "TEAM (1)"
+				(path "/3bd00a05-70db-4d54-9b07-3886f051a9d9"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
